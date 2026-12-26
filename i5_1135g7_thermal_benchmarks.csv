@@ -1,0 +1,4 @@
+profile,no_turbo,threads,pkg_temp_c,status
+powersave,0,4,82,throttled_fan
+powersave,1,2,80,quiet_fan
+balanced-bazzite,1,2,76,active_cooling
